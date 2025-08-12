@@ -1,0 +1,17 @@
+<div class="container mt-4">
+  <h2>Lista de Personajes</h2>
+  <div *ngIf="loading" class="alert alert-info">Cargando...</div>
+  <div *ngIf="errorMessage" class="alert alert-danger">{{errorMessage}}</div>
+
+  <div class="row">
+    <div class="col-md-3" *ngFor="let char of characters">
+      <div class="card mb-3">
+        <img [src]="char.image" class="card-img-top">
+        <div class="card-body">
+          <h5>{{char.name}}</h5>
+          <p>{{char.species}} - {{char.status}}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

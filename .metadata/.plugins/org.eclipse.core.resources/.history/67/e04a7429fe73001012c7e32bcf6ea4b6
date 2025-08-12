@@ -1,0 +1,10 @@
+package com.backend.modelo;
+
+import lombok.Data;
+
+@Data
+public class CharacterResponse {
+
+	private Info info;
+    private List<Character> results;
+}

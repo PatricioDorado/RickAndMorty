@@ -1,0 +1,16 @@
+<div class="container mt-4">
+  <h2>Buscar Personaje por ID</h2>
+  <input type="number" [(ngModel)]="query" placeholder="ID del personaje" class="form-control mb-2">
+  <button class="btn btn-primary" (click)="search()">Buscar</button>
+
+  <div *ngIf="errorMessage" class="alert alert-danger mt-3">{{errorMessage}}</div>
+
+  <div *ngIf="character" class="card mt-3">
+    <img [src]="character.image" class="card-img-top">
+    <div class="card-body">
+      <h5>{{character.name}}</h5>
+      <p>{{character.species}} - {{character.status}}</p>
+      <button class="btn btn-success" (click)="downloadPDF()">Descargar PDF</button>
+    </div>
+  </div>
+</div>
